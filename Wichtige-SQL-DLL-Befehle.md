@@ -1,9 +1,12 @@
 ***
 ### Autor: Daan de Dios / Datum: 2018-09-02 / WIKI: Wichtige Befehle
 
-***
 
 ***
+Bei Fragen stehe ich euch gerne zu Verfügung: "SQL.dedios@gmail.com" oder per WhatsApp.
+***
+***
+
 -- Erstellen einer Datenbank --
 
 `CREATE DATABASE <DB_Name> DEFAULT CHARACTER SET utf8;`
